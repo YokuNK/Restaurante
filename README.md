@@ -2,7 +2,36 @@
 
 Punto de venta para restaurantes en Windows. Gestiona el menú, los pedidos, la cocina, la caja y los reportes desde una PC y las tabletas de tu red local.
 
-**[Descargar Restaurante para Windows x64](https://github.com/Ayanokouji435/Restaurante/releases/latest/download/Instalar-Restaurante.exe)** · [Ver versiones](https://github.com/Ayanokouji435/Restaurante/releases)
+**[Descargar Restaurante para Windows x64](https://github.com/YokuNK/Restaurante/releases/latest/download/Instalar-Restaurante.exe)** · [Cómo instalar](#primera-instalación) · [Ver versiones](https://github.com/YokuNK/Restaurante/releases)
+
+![Pedidos con el mapa de mesas, el menú y dos campechanas para la mesa 5](capturas/pedidos.png)
+
+## Del pedido al cobro
+
+Elige una mesa, agrega los platillos y anota las indicaciones para cocina. Cuando el pedido esté listo, el mesero recibe el aviso y puede cobrarlo en caja.
+
+| Cocina | Caja |
+| --- | --- |
+| [![Tres comandas con tiempos y notas de preparación](capturas/cocina.png)](capturas/cocina.png) | [![Cuenta de $242.43 con $300 recibidos y $57.57 de cambio](capturas/caja.png)](capturas/caja.png) |
+| Consulta el tiempo de espera y marca el pedido completo como listo. | Revisa el total con IVA, el cambio y el efectivo esperado en el turno. |
+
+## Menú y ventas
+
+| Catálogo de productos | Reportes |
+| --- | --- |
+| [![Productos con precios antes y después del IVA](capturas/productos.png)](capturas/productos.png) | [![Ventas por hora y desglose por método de pago en modo oscuro](capturas/ventas.png)](capturas/ventas.png) |
+| Busca platillos, ajusta precios y desactiva productos. | Consulta las ventas por día, semana, mes o año y descarga el informe. |
+
+## En tableta y teléfono
+
+En una tableta puedes ver el menú y el pedido lado a lado. En el teléfono, usa la barra inferior para alternar entre ambos.
+
+<p align="center">
+  <a href="capturas/pedidos-vertical.png"><img src="capturas/pedidos-vertical.png" width="57%" alt="Menú y pedido de la mesa 5 en una tableta vertical"></a>
+  <a href="capturas/movil.png"><img src="capturas/movil.png" width="35.6%" alt="Mapa de mesas y menú con navegación inferior en el teléfono"></a>
+</p>
+
+Las capturas muestran datos de ejemplo. Selecciona una imagen para verla en tamaño completo.
 
 ## Primera instalación
 
